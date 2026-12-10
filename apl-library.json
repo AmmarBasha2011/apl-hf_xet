@@ -1,0 +1,20 @@
+{
+  "name": "hf_xet",
+  "package": "hf-xet",
+  "version": "1.0.0",
+  "title": "مكتبة hf_xet للغة APL",
+  "description": "مكتبة hf_xet للغة APL. كلمات عربية للغة APL تلف حزمة hf_xet.",
+  "entry": "hf_xet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hf-xet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hf_xet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hf_xet"
+}
